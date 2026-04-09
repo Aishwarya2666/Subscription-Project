@@ -1,5 +1,6 @@
 import { useSubscription } from '../context/SubscriptionContext';
 import { Download, Calendar, Activity, CreditCard } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const SubscriptionDetails = () => {
   const { activeSubscription, toggleAutoRenew } = useSubscription();
@@ -9,7 +10,7 @@ const SubscriptionDetails = () => {
       <div className="glass-panel text-center">
         <h3 className="heading-md">No Active Subscription</h3>
         <p className="text-muted" style={{ marginBottom: '1rem' }}>You don't have an active subscription plan right now.</p>
-        <a href="/pricing" className="btn btn-primary">View Plans</a>
+        <Link to="/pricing" className="btn btn-primary">View Plans</Link>
       </div>
     );
   }

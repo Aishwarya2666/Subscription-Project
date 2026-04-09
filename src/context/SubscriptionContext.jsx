@@ -6,8 +6,12 @@ const SubscriptionContext = createContext();
 export const useSubscription = () => useContext(SubscriptionContext);
 
 const mockPlans = [
+  { id: 'price_basic_monthly', name: 'Basic Monthly', price: 499, interval: 'month', features: ['Basic features', 'Standard support', '5GB Storage'] },
+  { id: 'price_basic_annual', name: 'Basic Annual', price: 4999, interval: 'year', features: ['Basic features', 'Standard support', '50GB Storage', '2 months free'] },
   { id: 'price_monthly', name: 'Pro Monthly', price: 1299, interval: 'month', features: ['All basic features', 'Priority support', '10GB Storage'] },
   { id: 'price_annual', name: 'Pro Annual', price: 12999, interval: 'year', features: ['All basic features', 'Priority support', '100GB Storage', '2 months free'] },
+  { id: 'price_enterprise_monthly', name: 'Enterprise Monthly', price: 2999, interval: 'month', features: ['All pro features', '24/7 Phone support', 'Unlimited Storage', 'Custom branding'] },
+  { id: 'price_enterprise_annual', name: 'Enterprise Annual', price: 29999, interval: 'year', features: ['All pro features', '24/7 Phone support', 'Unlimited Storage', 'Custom branding', 'Dedicated account manager'] },
 ];
 
 export const SubscriptionProvider = ({ children }) => {
